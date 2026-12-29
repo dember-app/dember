@@ -31,7 +31,7 @@
 - **One look is enough**: one ember shows how all your sessions are doing.
 - **Answer on the spot**: pick one of two ready answers, and the agent goes on. For sessions in [Orca](https://orca.dev).
 - **All your work in one list**: the sessions that need you come first.
-- **Your servers, too**: over SSH. Dember installs nothing there.
+- **Your servers, too**: their sessions stand beside those of your Mac, over SSH.
 - **Comes when you call**: press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>D</kbd> and it flies to your pointer.
 - **Token use**: by day, by model and by machine.
 

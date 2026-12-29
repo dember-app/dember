@@ -48,6 +48,7 @@ The server needs omp, Python 3.9 or later, and a login with your SSH key, withou
 |---|---|
 | “Needs a login key” | Leave your key there, in a terminal: `ssh-copy-id name` |
 | “First connection to this server” | Log in once in a terminal: `ssh name` |
+| “Not the server it was before” | Only if you know that the server is new: `ssh-keygen -R name`, then `ssh name`. Otherwise somebody may stand in for it: do not connect |
 | “No connection” | Check the address and the network |
 | “Python 3 is missing” | Install Python 3.9 or later on the server |
 | “Connected, no omp sessions yet” | Nothing. It is ready |
@@ -84,6 +85,12 @@ Click Dember, then **Token use**. It needs [Bun](https://bun.sh). The amounts ar
 
 <p align="center"><img src="../pictures/tokensEnglish.png" width="400" alt="The token use by day and by model"></p>
 
+Do you submit your use to tokscale.ai? Set your profile once, and what you use on other machines counts, too:
+
+```sh
+defaults write app.dember.mac configuration -dict-add tokenUsage '{ profileURL = "https://tokscale.ai/api/users/NAME"; }'
+```
+
 ## Start at login
 
 Add Dember in **System Settings › General › Login Items**.
@@ -96,7 +103,7 @@ Add Dember in **System Settings › General › Login Items**.
 | No bubble when an agent asks | Check in the right-click menu that **Speech Bubbles** is on and Dember is not quiet. omp also needs access to Claude |
 | “It runs in another terminal” | Only sessions in Orca take answers from Dember. Answer in that terminal |
 | “There is unfinished text in that window” | Send or delete that text first |
-| A session is missing | You have hidden it: click **Show hidden work** below the list. Or it is older than 14 days, or its folder is under **Settings › Connections › Hidden Folders** |
+| A session is missing | You have hidden it: click **Show hidden work** below the list. Or it is older than 14 days, or its folder name or title has a word from **Settings › Connections › Hidden Words** |
 | Dember itself is missing | Choose **Show Dember** in the menu bar, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>D</kbd> |
 
 Nothing helps? [Open an issue](https://github.com/dember-app/dember/issues/new/choose).
