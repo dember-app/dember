@@ -1,0 +1,48 @@
+name: Bug · 버그
+description: Dember does something that it should not do · 뎀버가 이상하게 움직여요
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Korean, both are fine. This page is public: please leave out names of servers and anything private from your sessions.
+        한국어와 영어 모두 좋습니다. 누구나 보는 곳이니 서버 이름과 세션의 비공개 내용은 빼 주세요.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect? · 무슨 일이 있었고, 원래는 어때야 하나요?
+      description: A picture or a short film helps a lot. · 화면을 찍은 그림이나 영상이 있으면 큰 도움이 됩니다.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too? · 어떻게 하면 다시 생기나요?
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Dember · 뎀버 버전
+      description: At the top of the settings, with the number in brackets · 설정 창 맨 위에 있습니다. 괄호 안의 숫자까지 적어 주세요
+      placeholder: 0.1.0 (41)
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS · Mac과 macOS
+      placeholder: MacBook Pro M3, macOS 26.5
+    validations:
+      required: true
+  - type: dropdown
+    id: place
+    attributes:
+      label: Where do the sessions run? · 세션은 어디에서 도나요?
+      options:
+        - On this Mac · 이 Mac
+        - On a server · 서버
+        - On both · 둘 다
+        - It has nothing to do with it · 관계없음
