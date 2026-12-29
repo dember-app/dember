@@ -13,11 +13,11 @@ Dember has no server and no account of its own. It collects no statistics.
 
 | Where | What | When |
 |---|---|---|
-| A small Claude model, through your omp login | The end of a finished reply, up to 6,000 characters, also from your servers. The model tells whether it is a question and prepares two answers. This counts towards your limits or your API bill | After every finished reply |
-| Your providers, through omp | The question how much of your limits is used | When you open the token page |
+| Anthropic’s Claude Sonnet, through your omp login | The end of a finished reply, up to 6,000 characters, also from your servers. The model tells whether it is a question and prepares two answers. This counts towards your limits or your API bill | After every finished reply. At the first start, for the sessions that are open then |
+| The providers of your models, through omp | A request for how much of your limits is used | When you open the token page |
 | The npm registry | The download of tokscale, by Bun, on this Mac and on servers that have Bun. tokscale only counts and submits nothing | When you open the token page |
 
-The reading by the model cannot be switched off yet. You can keep folders out of it.
+The first of these cannot be switched off yet. You can keep folders out of it.
 
 ## What it keeps
 

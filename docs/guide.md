@@ -19,13 +19,15 @@ English · [한국어](guide.ko.md) · [Dember](../README.md)
 
 ## Answer a question
 
-Click one of the two answers, then click again to confirm. This works for sessions that run in Orca. For any other answer, click **Open session**.
+Click one of the two answers, then click again to confirm. For any other answer, click **Open session**.
+
+Both work for sessions that run in [Orca](https://orca.dev). Answer all others in their own terminal.
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../pictures/questionEnglish.png"><img src="../pictures/questionEnglish.webp" width="700" alt="A question comes in and is answered with two clicks"></picture></p>
 
 ## See all the work
 
-Click Dember. If the list covers it, it crawls out.
+Click Dember.
 
 | Group | Meaning |
 |---|---|
@@ -38,16 +40,17 @@ Click Dember. If the list covers it, it crawls out.
 
 ## Watch a server
 
-Open **Settings › Connections › Add Servers**. Dember lists the names it finds in your SSH config, Orca, NetBird and Tailscale. You can also type an address. It connects only to the servers you choose.
+Open **Settings › Connections › Add Servers**. Dember lists the names it finds in your SSH config, Orca, NetBird and Tailscale. You can also type an address.
 
-The server needs omp, Python 3.9 or later, and a login with your SSH key that asks for nothing.
+The server needs omp, Python 3.9 or later, and a login with your SSH key, without a password.
 
 | Dember says | What to do |
 |---|---|
-| Needs a login key, or First connection to this server | Log in once in a terminal: `ssh name` |
-| No connection | Check the address and the network |
-| Python 3 is missing | Install Python 3.9 or later on the server |
-| Connected, no omp sessions yet | Nothing. It is ready |
+| “Needs a login key” | Leave your key there, in a terminal: `ssh-copy-id name` |
+| “First connection to this server” | Log in once in a terminal: `ssh name` |
+| “No connection” | Check the address and the network |
+| “Python 3 is missing” | Install Python 3.9 or later on the server |
+| “Connected, no omp sessions yet” | Nothing. It is ready |
 
 <p align="center"><img src="../pictures/serversEnglish.png" width="400" alt="Choosing the servers"></p>
 
@@ -73,11 +76,11 @@ Right-click Dember and choose **Look**.
   </tr>
 </table>
 
-In the same menu, **Quiet for a While** stops the speech bubbles, and **Hide Dember** leaves only the icon in the menu bar.
+In the same menu, **Quiet for a While** stops the speech bubbles. **Hide Dember** leaves only the icon in the menu bar, and **Show Dember** there brings it back.
 
 ## Token use
 
-Click Dember, then **Token use**. The amounts are what the tokens would cost at API prices, not your bill.
+Click Dember, then **Token use**. It needs [Bun](https://bun.sh). The amounts are what the tokens would cost at API prices, not your bill.
 
 <p align="center"><img src="../pictures/tokensEnglish.png" width="400" alt="The token use by day and by model"></p>
 
@@ -90,9 +93,10 @@ Add Dember in **System Settings › General › Login Items**.
 | What you see | What helps |
 |---|---|
 | No sessions at all | **Settings › Connections › Programs** shows what is missing |
-| No bubble when an agent asks | Check in the right-click menu that **Speech Bubbles** is on and Dember is not quiet. omp also needs a Claude login |
+| No bubble when an agent asks | Check in the right-click menu that **Speech Bubbles** is on and Dember is not quiet. omp also needs access to Claude |
 | “It runs in another terminal” | Only sessions in Orca take answers from Dember. Answer in that terminal |
 | “There is unfinished text in that window” | Send or delete that text first |
-| A session is missing | It is older than 14 days, or its folder is under **Settings › Connections › Hidden Folders** |
+| A session is missing | You have hidden it: click **Show hidden work** below the list. Or it is older than 14 days, or its folder is under **Settings › Connections › Hidden Folders** |
+| Dember itself is missing | Choose **Show Dember** in the menu bar, or press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>D</kbd> |
 
 Nothing helps? [Open an issue](https://github.com/dember-app/dember/issues/new/choose).

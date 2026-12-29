@@ -1,5 +1,5 @@
 name: Question · 질문
-description: Something is not clear · 궁금한 것, 잘 안 되는 것
+description: Something is not clear · 궁금한 것이 있어요
 labels: [question]
 body:
   - type: textarea

@@ -1,5 +1,5 @@
 name: Bug · 버그
-description: Dember does something that it should not do · 뎀버가 이상하게 움직여요
+description: Dember does not work as it should · 뎀버가 제대로 동작하지 않아요
 labels: [bug]
 body:
   - type: markdown
@@ -11,7 +11,7 @@ body:
     id: happened
     attributes:
       label: What happened, and what did you expect? · 무슨 일이 있었고, 원래는 어때야 하나요?
-      description: A picture or a short film helps a lot. · 화면을 찍은 그림이나 영상이 있으면 큰 도움이 됩니다.
+      description: A screenshot or a recording helps. Hide anything private in it. · 스크린샷이나 화면 녹화가 있으면 좋습니다. 비공개 내용은 가려 주세요.
     validations:
       required: true
   - type: textarea

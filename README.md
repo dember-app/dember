@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center">A small ember on your Mac that lights up when your coding agents need you.</p>
+<p align="center">A small ember on your Mac that lights up when your coding agents need you.<br>Works with <a href="https://omp.sh">omp</a>.</p>
 
 <p align="center">
   <a href="https://github.com/dember-app/dember/releases/latest/download/Dember.dmg"><img src="pictures/downloadEnglish.svg" height="52" alt="Download for Mac"></a>
@@ -29,9 +29,9 @@
 ## Features
 
 - **One look is enough**: one ember shows how all your sessions are doing.
-- **Answer on the spot**: pick one of two ready answers, and the agent goes on.
+- **Answer on the spot**: pick one of two ready answers, and the agent goes on. For sessions in [Orca](https://orca.dev).
 - **All your work in one list**: the sessions that need you come first.
-- **Your servers, too**: over SSH, with nothing to install there.
+- **Your servers, too**: over SSH. Dember installs nothing there.
 - **Comes when you call**: press <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>D</kbd> and it flies to your pointer.
 - **Token use**: by day, by model and by machine.
 
@@ -42,12 +42,12 @@ Open [Dember.dmg](https://github.com/dember-app/dember/releases/latest/download/
 | | You need | What for |
 |---|---|---|
 | **Required** | macOS 26 or later, Apple silicon | |
-| | [omp](https://omp.sh) with a Claude login | The agent that Dember watches |
+| | [omp](https://omp.sh) with access to Claude | The agent that Dember watches |
 | | Apple’s Command Line Tools | Reading the sessions. Install: `xcode-select --install` |
 | **Optional** | [Orca](https://orca.dev) | Answering from Dember and opening sessions |
 | | [Bun](https://bun.sh) | Seeing your token use |
 
-The first start shows what is there and what is missing.
+The first start shows what is missing.
 
 ## Usage
 
@@ -56,7 +56,7 @@ The first start shows what is there and what is missing.
 | Click | See all the work |
 | Drag | Move it |
 | Scroll | Make it bigger or smaller |
-| Right-click | Hide it, keep it quiet, change its look, open the settings |
+| Right-click | Hide it, keep it quiet, change its look, open the settings, quit |
 | <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>D</kbd> | Call it to the pointer, send it back |
 
 The [guide](docs/guide.md) tells you what the faces mean, how to add a server, and what to do when something is wrong.
@@ -67,13 +67,13 @@ The [guide](docs/guide.md) tells you what the faces mean, how to add a server, a
 Not yet. Today it works with omp. Others will follow.
 
 **Does my work leave my Mac?**<br>
-Dember has no server and collects nothing. To tell a question from a report, it sends the end of each reply to a small Claude model, through your own omp login. See [privacy](docs/privacy.md).
+Yes, one part: the end of every finished reply goes to Anthropic’s Claude, through your own omp login. That is how Dember tells a question from a report. It cannot be switched off yet. Dember itself has no server and collects nothing. See [privacy](docs/privacy.md).
 
 **How do I update or remove it?**<br>
-Download it again and replace the old one. Your settings stay. To remove it, quit it and put it in the Trash.
+Download it again and replace the old one. Your settings stay. To remove it, choose **Quit Dember** in its menu and put the app in the Trash.
 
 ## Feedback
 
 Found a bug, or have an idea or a question? [Open an issue](https://github.com/dember-app/dember/issues/new/choose), in English or Korean. Report security problems to [security@dember.app](mailto:security@dember.app).
 
-<sub>The source code is not public. This repository holds the downloads, the documents and the issues.</sub>
+<sub>The source code is not public.</sub>
