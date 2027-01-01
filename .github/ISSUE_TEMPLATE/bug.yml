@@ -31,6 +31,17 @@ body:
     validations:
       required: true
   - type: input
+    id: tool
+    attributes:
+      label: Agent tool and its version · 에이전트 도구와 버전
+      placeholder: Claude Code 2.1.371
+  - type: textarea
+    id: report
+    attributes:
+      label: Report of Dember · 뎀버의 보고서
+      description: Settings › Connections › Agent Tools, when it says “Cannot read it” · 설정 › 연결 › 에이전트 도구에 “못 읽고 있음”이라고 나올 때
+      render: text
+  - type: input
     id: mac
     attributes:
       label: Mac and macOS · Mac과 macOS
