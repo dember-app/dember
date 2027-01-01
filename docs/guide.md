@@ -154,6 +154,10 @@ The line of the tool then says “Connected”, and it works in sessions that yo
 
 The page of the first start and **Settings › Connections › Agent Tools** show the version of each tool. When there is a newer one, it stands beside it, and **Copy Command** copies the command that installs it. Dember looks for the newest version of the way you installed the tool, such as npm or Homebrew. It never updates a tool itself. To stop looking, switch off **Look for New Versions**.
 
+## New versions of Dember
+
+Once a day Dember asks dember.app for its newest version. When there is a newer one, it tells you once in a bubble, and the top of the settings window keeps a link such as **Get 0.1.15**. Both open the place to download it. Dember does not replace itself: quit it, put the new one in the place of the old one, and [allow it](../README.md#install) as you did the first time. To stop asking, switch off **Look for New Versions** in **Settings › Connections**.
+
 ## When Dember cannot read a tool
 
 When a tool writes its records differently in a new version, Dember may not be able to read them. It tells you once in a bubble and writes “Cannot read it” beside the tool in **Settings › Connections › Agent Tools**. Meanwhile, look into the windows of that tool yourself. Click **Copy Report** and paste it into an [issue](https://github.com/dember-app/dember/issues/new/choose): that helps to repair it.

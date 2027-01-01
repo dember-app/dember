@@ -4,7 +4,7 @@ English · [한국어](privacy.ko.md) · [Dember](../README.md)
 
 Dember has no server and no account of its own. It collects no statistics.
 
-As of Dember 0.1.13.
+As of Dember 0.1.14.
 
 ## What it reads
 
@@ -40,6 +40,7 @@ Without omp, or with [Reading Replies](guide.md#reading-replies) off, no reply o
 | models.dev | A request for the price list of the models | Once a day when you open the token page, and again after an hour when that did not work. At once when you count everything again. Also when you forget the tokens of a server. Not if you use omp only and have set no address of tokscale |
 | tokscale.ai | A request for the public profile of your token use there | Only if you have [set its address](guide.md#token-use). When you open the token page, every 10 minutes while it is open, when you refresh it, and when you forget the tokens of a server |
 | registry.npmjs.org, formulae.brew.sh | A request for the newest versions of the agent tools found on this Mac. They can see which tools these are, and of OpenCode whether it is 1 or 2. The versions you have are not sent | Once a day when you open the page of the first start or **Settings › Connections**, and again after an hour when that did not work |
+| dember.app, delivered by Cloudflare | A request for the file that names the newest Dember. Neither the version you have nor any of your work goes along. Cloudflare can see the internet address that asks | Once a day while Dember runs, after the first set-up, and again after an hour when that did not work |
 | The services that omp and Codex ask by themselves when Dember starts them, such as registry.npmjs.org, github.com and makers of models | Requests for lists of models and for new versions. None of your work is in them | When a reply is read, when you send a prepared answer to Codex, and while the token page is open |
 | The servers you choose, over SSH. With Orca on a server, new tabs and your answers to omp there go through Orca’s own connection | The programs that read the sessions and count the tokens there, the name you gave the server, and all your hidden words, so that hidden work never leaves it. Which session you open or end there, and the answers that you give to it. For counting tokens also what it has counted there before, when your days begin, and the price list | While Dember runs. For counting tokens only while the token page is open, and once when you forget the tokens of a server |
 
@@ -53,7 +54,7 @@ This is how you stop each of them:
 - **Limits and prices**: only the token page asks for them, and for prices also **Forget Its Tokens** in the settings of a server.
 - **What omp and Codex ask by themselves**: nothing, as long as no reply is read, you send no prepared answer to Codex and the token page is closed.
 - **tokscale.ai**: [take its address out](guide.md#token-use) again.
-- **Newest versions**: switch off **Look for New Versions** under **Settings › Connections**. The page of the first start has asked once before that.
+- **Newest versions**, of Dember and of the tools: switch off **Look for New Versions** under **Settings › Connections**. The page of the first start has asked once for those of the tools before that.
 - **Servers**: switch the server off or [remove it](guide.md#watch-a-server) under **Settings › Connections**.
 
 ## What it puts into your tools
@@ -86,7 +87,7 @@ All of it is kept on this Mac only: in the folder `~/Library/Application Support
 - The token counts of the last 12 weeks: the addresses of the computers, days, models and amounts, with IDs in place of the names of folders and sessions. Those of a server that you have switched off or removed go all together when you open the token page and the last day is older than that. Also when each computer was counted last, and the price list of the models.
 - For each account the last limits and saved resets, the plan, the tools and folders in which it is signed in, and when the login file of Codex last changed. In place of the mail address and of the IDs of the organization and the account it keeps values that only tell whether two accounts are the same, and the first letter of the mail domain.
 - Where the files are that it has put into your tools, with their checksums.
-- The newest versions of the tools, with the time when it asked, and of which versions it has told you that it cannot read them.
+- The newest versions of Dember and of the tools, with the time when it asked, of which newer Dember it has told you, and of which versions of tools that it cannot read them.
 - The IDs of the sessions to which you have sent an answer that Dember had prepared, until Dember starts again.
 - An empty file that says that Dember is running. When a file with token counts cannot be read any more, it stays there as well.
 

@@ -37,7 +37,7 @@
 
 ## Does it work with my setup?
 
-As of Dember 0.1.13. The app runs on a Mac with Apple silicon (M1 or later) and macOS 26 or later. It does not run on Intel Macs, Windows or Linux. Sessions on a Linux server can be [watched from the Mac over SSH](#servers-over-ssh).
+As of Dember 0.1.14. The app runs on a Mac with Apple silicon (M1 or later) and macOS 26 or later. It does not run on Intel Macs, Windows or Linux. Sessions on a Linux server can be [watched from the Mac over SSH](#servers-over-ssh).
 
 | Mark | Meaning |
 |---|---|
@@ -147,7 +147,7 @@ Yes. You see what every session is doing and are told when one needs you. You ca
 No reply of an agent goes to a model before you agree. With **Reading Replies** on, the end of a finished omp reply goes to Anthropic’s Claude, through your own omp login. That is how Dember tells a question from a report and prepares answers. Each reply uses a little of your limits or your API bill. If you have omp, Dember asks at the first start, and you can change it in the settings at any time. For the other tools, for servers that you add, and for replies written by other makers’ models it is off at first. That is not the whole list: requests for limits, prices and new versions go out without asking you, with none of your work in them, and a server that you choose gets the programs that watch it, the words by which you hide work, and your answers. Dember itself has no server and collects nothing. [Privacy](docs/privacy.md) has all of it, and how to stop each of them.
 
 **How do I update or remove it?**<br>
-Quit Dember, download it again and replace the old one. Your settings stay. macOS blocks each new version once, too: [allow it](#install) as you did the first time. It may also ask again whether Dember may control your terminal. To remove Dember, click **Disconnect** for every tool in **Settings › Connections › Agent Tools** **before** you put the app in the Trash. The [guide](docs/guide.md#remove-dember) has the other steps.
+Dember tells you once when there is a new version, and the top of its settings says it, too. Quit Dember, download it again and replace the old one. Your settings stay. macOS blocks each new version once, too: [allow it](#install) as you did the first time. It may also ask again whether Dember may control your terminal. To remove Dember, click **Disconnect** for every tool in **Settings › Connections › Agent Tools** **before** you put the app in the Trash. The [guide](docs/guide.md#remove-dember) has the other steps.
 
 ## Feedback
 
