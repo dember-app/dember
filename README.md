@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Apple_silicon-M1_or_later-FF8F1F?labelColor=241812" alt="Apple silicon, M1 or later">
 </p>
 
-<p align="center">English · <a href="README.ko.md">한국어</a></p>
+<p align="center">English · <a href="README.ko.md">한국어</a> · <a href="https://dember.app/">dember.app</a></p>
 
 <p align="center">
   <picture>
@@ -110,6 +110,12 @@ A Linux server needs Python 3.9 or later and a login with your SSH key, without 
 
 Open [Dember.dmg](https://github.com/dember-app/dember/releases/latest/download/Dember.dmg) and drag Dember into your Applications folder.
 
+**macOS blocks Dember the first time**, because it has no signature of Apple yet. To allow it:
+
+1. Open Dember and click **Done**, not **Move to Trash**.
+2. Go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway**.
+3. Confirm once more.
+
 | | You need | What for |
 |---|---|---|
 | **Required** | macOS 26 or later, Apple silicon | |
@@ -118,7 +124,7 @@ Open [Dember.dmg](https://github.com/dember-app/dember/releases/latest/download/
 | **Optional** | omp, logged in to Claude | Telling questions from reports, and ready answers |
 | | [Orca](https://orca.dev) | Answering omp on a server from Dember |
 
-Open Dember. At the first start a page shows what is missing, and the sessions that run show up by themselves. To allow commands of omp and Claude Code from here, click **Connect** on that page and open a new session.
+At the first start a page shows what is missing, and the sessions that run show up by themselves. To allow commands of omp and Claude Code from here, click **Connect** on that page and open a new session.
 
 ## Usage
 
@@ -141,7 +147,7 @@ Yes. You see what every session is doing and are told when one needs you. You ca
 No reply of an agent goes to a model before you agree. With **Reading Replies** on, the end of a finished omp reply goes to Anthropic’s Claude, through your own omp login. That is how Dember tells a question from a report and prepares answers. Each reply uses a little of your limits or your API bill. If you have omp, Dember asks at the first start, and you can change it in the settings at any time. For the other tools, for servers that you add, and for replies written by other makers’ models it is off at first. That is not the whole list: requests for limits, prices and new versions go out without asking you, with none of your work in them, and a server that you choose gets the programs that watch it, the words by which you hide work, and your answers. Dember itself has no server and collects nothing. [Privacy](docs/privacy.md) has all of it, and how to stop each of them.
 
 **How do I update or remove it?**<br>
-Quit Dember, download it again and replace the old one. Your settings stay. To remove it, click **Disconnect** for every tool in **Settings › Connections › Agent Tools** **before** you put the app in the Trash. The [guide](docs/guide.md#remove-dember) has the other steps.
+Quit Dember, download it again and replace the old one. Your settings stay. macOS blocks each new version once, too: [allow it](#install) as you did the first time. It may also ask again whether Dember may control your terminal. To remove Dember, click **Disconnect** for every tool in **Settings › Connections › Agent Tools** **before** you put the app in the Trash. The [guide](docs/guide.md#remove-dember) has the other steps.
 
 ## Feedback
 

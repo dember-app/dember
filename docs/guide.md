@@ -273,6 +273,7 @@ Is the app gone already? Install it again and begin with step 1, or delete the f
 
 | What you see | What helps |
 |---|---|
+| “‘Dember’ Not Opened” | Click **Done**, not **Move to Trash**, and [allow it](../README.md#install) |
 | No sessions at all | **Agent Tools** and **Programs** in **Settings › Connections** show what is missing |
 | No bubble when an agent asks | Check in the right-click menu that **Speech Bubbles** is on and Dember is not quiet. When only questions at the end of replies are missing, look at **Also tell me when a reply has come** in **Settings › General** |
 | An agent asks, but there are no buttons | See [when there are none](#answer-a-question). omp and Claude Code have to be [connected](#answer-from-here), and the session opened after that. The [compatibility tables](../README.md#does-it-work-with-my-setup) say which tools can only be answered in their own window, on this Mac and on a server |
